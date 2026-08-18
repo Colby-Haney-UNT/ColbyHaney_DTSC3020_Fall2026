@@ -1,1 +1,1 @@
-# HaneyColby_DTSC3020_Fall2026
+# ColbyHaney_DTSC3020_Fall2026
